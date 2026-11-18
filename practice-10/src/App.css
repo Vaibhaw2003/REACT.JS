@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+}
+.App{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+.App h2{
+    margin-bottom: 20px;
+    color: #c13a3a;
+}
