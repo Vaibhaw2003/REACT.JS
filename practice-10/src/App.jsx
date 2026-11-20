@@ -23,7 +23,9 @@ function App() {
 
       {users.map(user => (
         <p className="p" key={user.id}>{user.name}</p>,
-        <p className="p" key={user.email}>{user.email}</p>
+        <p className="p" key={user.email}>{user.email}</p>,
+        <p className="p" key={user.phone}>{user.phone}</p>,
+        <p className="p" key={user.website}>{user.website}</p>
       ))}
     </div>
   );
