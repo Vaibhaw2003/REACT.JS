@@ -3,7 +3,6 @@ import Navbar from './components/Navbar'
 import Counter from './components/Counter'
 import './App.css'
 
-
 const App = () => {
   return (
       <div className="app-container">
